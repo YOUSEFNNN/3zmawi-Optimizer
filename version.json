@@ -1,6 +1,6 @@
 {
   "latest_version": "0.0.5",
   "download_url": "https://github.com/YOUSEFNNN/3zmawi-Optimizer/releases/download/v0.0.5/3z_Optimizer.exe",
-  "sha256": "525a21b3cf3a748683a09906fc24103d4c9e7156878cc703edf096942f6a4371",
+  "sha256": "de42d88ec27697d2912deeeea2f983f9e663df95e6fc896cd51c6c812d7ef036",
   "changelog": "تصميم Supercar Telemetry الجديد كلياً بـ 3 عدادات سرعة (CPU / RAM / GPU) مع تأثير Blur زجاجي كامل\nإضافة زر Nitro RAM Purge مع التنظيف التلقائي الذكي للذاكرة (Auto-Purge)\nإضافة وضع الألعاب التلقائي الذكي (Auto-Game Mode) لتسريع الجهاز تلقائياً عند فتح أي لعبة\nمحرك قياس سرعة الإنترنت الحقيقية من سيرفرات Fast.com (Download + Upload + Jitter + Packet Loss)\nإدارة كاملة لبرامج بداية تشغيل الويندوز (Startup Apps Manager) بضغطة واحدة\nإمكانية تخصيص زر الاختصار السريع (Keybind Recorder) بأي مفتاح مع نافذة تسجيل نيون\nدعم كامل للظهور على جميع نسخ الديسكورد المفتوحة في نفس الوقت (Discord / PTB / Canary)\nدعم 5 لغات كاملة مع ترجمة جميع القوائم والإشعارات + معالج تثبيت زجاجي جديد"
 }
