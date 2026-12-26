@@ -1,6 +1,6 @@
 {
-  "latest_version": "0.0.5",
-  "download_url": "https://github.com/YOUSEFNNN/3zmawi-Optimizer/releases/download/v0.0.5/3z_Optimizer.exe",
-  "sha256": "5719cd7e0678e33ed53c76e2ad381ed6ac01ff1ded6c3e1da90ac2687c8b4815",
-  "changelog": "New update v0.0.5"
+  "latest_version": "0.0.6",
+  "download_url": "https://github.com/YOUSEFNNN/3zmawi-Optimizer/releases/download/v0.0.6/3z_Optimizer.exe",
+  "sha256": "25076a29f463481d8b2e1bf7ee25eb6b587eca97ded7dca60f0fb3552fb34377",
+  "changelog": "أداء أخف واستهلاك شبه معدوم: تقليل استهلاك المعالج وكارت الشاشة (WebView2 GPU/CPU) وتحسين سرعة تحديث العدادات في الخلفية."
 }
